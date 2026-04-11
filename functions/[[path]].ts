@@ -140,9 +140,7 @@
      }
    }
  };
-
- export default {
-   async onRequest(ctx :EventContext<Record<string, string>, any, Record<string, unknown>>) {
-     return await worker_export_default.fetch(ctx.request, ctx.env, ctx) }
- }
+ 
+ export async function onRequest(ctx :EventContext<Record<string, string>, any, Record<string, unknown>>) {
+     return await worker_export_default.fetch(ctx.request, ctx.env, ctx)                                  }
  
